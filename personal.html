@@ -454,6 +454,12 @@ nav a[aria-current="page"]{color:var(--earth);text-decoration:underline;text-dec
 .sc-time p{margin:0;font-size:.95rem;line-height:1.7;color:#333}
 .sc-time em{color:#825A38;font-weight:700}
 @media (max-width:860px){.sc-time{grid-template-columns:1fr;gap:2rem;max-width:560px;margin-inline:auto}}
+.sc-recap{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:2.2rem;align-items:center;max-width:900px;margin:3.4rem auto 0}
+.sc-recap video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#000;border-radius:8px;box-shadow:0 0 0 1px rgba(200,157,74,.5),0 26px 60px rgba(0,0,0,.45)}
+.sc-recap .sc-kicker{margin:0}
+.sc-recap h3{font-family:var(--serif-head);font-weight:600;font-size:clamp(1.6rem,3vw,2.2rem);color:#F8F4EC;margin:.3rem 0 .8rem}
+.sc-recap p{color:#E8DDC8;line-height:1.75;margin:0 0 1rem}
+@media (max-width:760px){.sc-recap{grid-template-columns:1fr;text-align:center}.sc-recap video{max-width:320px;margin-inline:auto}}
 .sc-more{max-width:760px;margin:3.4rem auto 0;text-align:center}
 .sc-more h3{font-family:var(--serif-head);font-weight:600;font-size:clamp(1.7rem,3.4vw,2.4rem);color:#F8F4EC;display:inline-block;padding:.3rem 1.4rem;border-block:1px solid #C89D4A}
 .sc-more p{color:#E8DDC8;margin:1.1rem auto 0;max-width:62ch}
@@ -816,6 +822,17 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 118px)}
         <p>Then, in an unexpected turn, I reconnected with the very same band whose music and name had stayed with me all those years. A conversation about a book signing turned into a friendship, and that friendship sparked a collaboration.</p>
       </li>
     </ol>
+    <div class="sc-recap" id="sc-recap">
+      <video controls playsinline preload="none" poster="assets/video/southern-chaos-signing-poster.webp" aria-label="Photo recap of the Southern Chaos book signing at Mile Marker 803">
+        <source src="assets/video/southern-chaos-signing-recap.mp4" type="video/mp4">
+      </video>
+      <div>
+        <p class="sc-kicker">Nov 27 · Mile Marker 803 · European Village</p>
+        <h3>The night it all came full circle</h3>
+        <p>The night after Thanksgiving, Southern Chaos took the stage in the European Village and I signed books at a table just a few feet away. Old friends, new readers, great music, and yes, a banana. Eleven years after I first heard their name, we shared a night together.</p>
+        <p>Here's the night in pictures. Thank you to everyone who came out, bought a book, or just stopped by to say hello.</p>
+      </div>
+    </div>
     <div class="sc-more">
       <h3>More than books. More than music.</h3>
       <p>This collaboration isn't just about a band playing music or an author signing books. It's about the stories behind the songs, the people behind the stories, and the connections we make along the way.</p>
