@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Figuring It Out//jennkassan.com//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:STANDARD
+DTSTART:20261101T020000
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1405-saloon-20261220@jennkassan.com
+DTSTAMP:20261212T044500Z
+DTSTART;TZID=America/New_York:20261220T180000
+DTEND;TZID=America/New_York:20261220T210000
+SUMMARY:Southern Chaos + Chasing Chaos at 1405 Saloon
+LOCATION:1405 Saloon\, 1405 E. Moody Blvd\, Bunnell\, FL 32110
+DESCRIPTION:Holiday book signing with Jenn Kassan and live music by Southern Chaos. Bring your copy to get signed or pick one up. Cash bar.
+URL:https://jennkassan.com/#events
+END:VEVENT
+END:VCALENDAR

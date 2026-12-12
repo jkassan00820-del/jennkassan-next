@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Figuring It Out//jennkassan.com//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:STANDARD
+DTSTART:20261101T020000
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cue-cookies-20261217@jennkassan.com
+DTSTAMP:20261212T044500Z
+DTSTART;TZID=America/New_York:20261217T180000
+DTEND;TZID=America/New_York:20261217T220000
+SUMMARY:Jenn Kassan at the Cue Note Billiards Christmas Cookie & Treat Exchange
+LOCATION:Cue Note Billiards\, 160 Cypress Point Pkwy\, Ste C114\, Palm Coast\, FL 32164
+DESCRIPTION:Customer Appreciation Christmas Cookie & Treat Exchange at Cue Note Billiards. Bring a homemade treat\, sip Christmas drinks\, and get a signed copy of Chasing Chaos\, Finding Home.
+URL:https://jennkassan.com/#events
+END:VEVENT
+END:VCALENDAR
