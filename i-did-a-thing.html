@@ -750,6 +750,17 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 118px)}
 .did .did-intro .lead-in{margin-top:0}
 /* header spacing (5 menu items) */
 @media (min-width:1100px){.head-in,.fh-in{display:flex!important;gap:2rem}.head-in nav,.fh-nav{margin-left:auto!important;margin-right:1.2rem}#nav ul,#fh-nav ul{gap:1.5rem}}
+/* Quick win / Tell the story: two big choice buttons */
+.win-card .seg-q{margin:.9rem 0 .5rem;font-size:.9rem;font-weight:700;color:#214534}
+.win-card .tabs.seg{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;border:0;margin:0 0 1.4rem;overflow:visible}
+.win-card .tabs.seg button{display:grid;justify-items:center;gap:.15rem;margin:0;padding:.85rem .6rem;border:2px solid #C89D4A;border-radius:12px;background:#fff;color:#214534;white-space:normal;text-align:center;transition:background .15s,color .15s,box-shadow .15s}
+.win-card .tabs.seg button b{font-family:var(--serif-head);font-size:1.25rem;font-weight:700;line-height:1.1}
+.win-card .tabs.seg button small{font-size:.8rem;color:#825A38;line-height:1.3}
+.win-card .tabs.seg .seg-ico{font-size:1.2rem;line-height:1}
+.win-card .tabs.seg button:hover{background:#FCF6EA}
+.win-card .tabs.seg button[aria-selected="true"]{background:#214534;border-color:#214534;color:#F8F4EC;box-shadow:0 4px 12px rgba(33,69,52,.25)}
+.win-card .tabs.seg button[aria-selected="true"] small{color:#E8DDC8}
+.win-card .tabs.seg button:focus-visible{outline:3px solid #C89D4A;outline-offset:2px}
 </style>
   <script data-goatcounter="https://jennkassanfio.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
@@ -833,9 +844,10 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 118px)}
 
     <div class="card-form win-card" id="win-card">
       <h3 class="cf-title">Share your win</h3>
-      <div class="tabs" role="tablist" aria-label="How much do you want to share?">
-        <button type="button" role="tab" id="t-quick" aria-selected="true" aria-controls="win-form" data-mode="quick">Quick win</button>
-        <button type="button" role="tab" id="t-story" aria-selected="false" aria-controls="win-form" data-mode="story">Tell the story</button>
+      <p class="seg-q" id="seg-q">How much do you want to share?</p>
+      <div class="tabs seg" role="tablist" aria-labelledby="seg-q">
+        <button type="button" role="tab" id="t-quick" aria-selected="true" aria-controls="win-form" data-mode="quick"><span class="seg-ico" aria-hidden="true">⚡</span><b>Quick win</b><small>Just one line</small></button>
+        <button type="button" role="tab" id="t-story" aria-selected="false" aria-controls="win-form" data-mode="story"><span class="seg-ico" aria-hidden="true">✍️</span><b>Tell the story</b><small>A few short questions</small></button>
       </div>
       <form id="win-form" novalidate>
         <div class="field">
