@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Figuring It Out//jennkassan.com//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:mm803-20270213@jennkassan.com
+DTSTAMP:20261212T050000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Southern Chaos + Jenn Kassan book signing at Mile Marker 803
+LOCATION:Mile Marker 803 Clubhouse\, European Village\, Palm Coast\, FL
+DESCRIPTION:Live music by Southern Chaos and a book signing with Jenn Kassan. Time to be announced: check jennkassan.com.
+URL:https://jennkassan.com/#events
+END:VEVENT
+END:VCALENDAR
