@@ -721,22 +721,40 @@ footer a:hover{color:var(--gold)}
 .pr blockquote b{font-style:normal;color:#214534}
 .pr figcaption{font-size:.88rem;color:#6b5a45;margin-top:auto}
 .pr figcaption a{color:#825A38;font-weight:600}
-.idt-band{background:var(--forest);color:#F8F4EC;padding:2.6rem 0;border-top:3px solid var(--gold)}
-.idtb-in{display:grid;grid-template-columns:auto 1fr;gap:2.6rem;align-items:center;max-width:1000px}
-.idt-band .idtb-big{margin:0;font-family:var(--serif-head);font-style:italic;font-weight:600;font-size:clamp(3rem,7vw,5rem);line-height:.95;color:var(--gold)}
-.idt-band h2{color:#F8F4EC;margin:0 0 .4rem}
-.idt-band p{color:#E8DDC8;margin:0;max-width:52ch;line-height:1.7}
-.idtb-cta{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-top:1.2rem}
-.idtb-tag{font-size:1rem;letter-spacing:.06em;color:var(--gold);font-weight:700}
-@media (max-width:780px){.idtb-in{grid-template-columns:1fr;gap:1rem;text-align:center}.idt-band p{margin-inline:auto}.idtb-cta{justify-content:center}}
 /* header spacing (5 menu items) */
 @media (min-width:1100px){.head-in,.fh-in{display:flex!important;gap:2rem}.head-in nav,.fh-nav{margin-left:auto!important;margin-right:1.2rem}#nav ul,#fh-nav ul{gap:1.5rem}}
+/* ===== #IDidAThing campaign ===== */
+.idt-ribbon{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:.5rem;padding:.55rem 1rem;background:#214534;color:#F8F4EC;text-decoration:none;font-size:.92rem;text-align:center}
+.idt-ribbon b{color:#C89D4A;letter-spacing:.03em}
+.idt-ribbon .r-new{background:#C89D4A;color:#214534;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;border-radius:999px;padding:.15rem .55rem}
+.idt-ribbon:hover .r-txt{text-decoration:underline;text-decoration-color:#C89D4A;text-underline-offset:4px}
+@media (max-width:520px){.idt-ribbon .r-txt{flex-basis:100%;font-size:.86rem}}
+.idt-camp{position:relative;overflow:hidden;background:radial-gradient(60% 80% at 90% 0%,rgba(200,157,74,.30) 0%,transparent 60%),#214534;color:#F8F4EC;padding:clamp(2.8rem,6vw,4.6rem) 0;border-bottom:4px solid #C89D4A}
+.camp-leaf{position:absolute;left:-50px;bottom:-40px;width:min(280px,36vw);opacity:.16;pointer-events:none}
+.camp-in{position:relative;display:grid;grid-template-columns:1.25fr .9fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.camp-in>*{min-width:0}
+.camp-kicker{margin:0;display:flex;align-items:center;gap:.6rem;font-size:.95rem;font-weight:700;color:#C89D4A;letter-spacing:.02em}
+.camp-kicker span{background:#C89D4A;color:#214534;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;border-radius:999px;padding:.2rem .6rem}
+.idt-camp .camp-big{margin:.6rem 0 0;font-family:var(--serif-head);font-style:italic;font-weight:600;font-size:clamp(3.6rem,10vw,7rem);line-height:.92;color:#C89D4A}
+.idt-camp h2{margin:.7rem 0 0;color:#F8F4EC;font-size:clamp(1.7rem,3.4vw,2.4rem)}
+.idt-camp .camp-sub{margin:.9rem 0 0;max-width:52ch;color:#E8DDC8;font-size:1.05rem;line-height:1.75}
+.camp-nudge{display:inline-flex;flex-direction:column;gap:.15rem;margin-top:1.3rem;padding:.8rem 1.1rem;border:1px solid rgba(200,157,74,.6);border-radius:12px;background:rgba(248,244,236,.06)}
+.camp-nudge .lbl{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:#C89D4A;font-weight:700}
+.camp-nudge b{font-family:var(--serif-head);font-size:1.4rem;color:#F8F4EC;line-height:1.2}
+.camp-cta{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1rem;margin-top:1.6rem}
+.camp-main{font-size:1.08rem;padding-inline:1.8rem}
+.camp-link{color:#E8DDC8;font-size:.95rem}
+.camp-link:hover{color:#C89D4A}
+.camp-art img{display:block;width:100%;max-width:440px;height:auto;margin-left:auto;border-radius:14px;box-shadow:0 18px 40px rgba(0,0,0,.35);transform:rotate(2deg);transition:transform .25s}
+.camp-art:hover img{transform:rotate(0) scale(1.02)}
+@media (max-width:860px){.camp-in{grid-template-columns:1fr;text-align:center}.camp-kicker,.camp-cta{justify-content:center}.idt-camp .camp-sub{margin-inline:auto}.camp-art img{max-width:250px;margin:0 auto}}
 </style>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Event", "name": "Twice Upon a Christmas: Christmas After Dark", "startDate": "2026-12-05T17:00:00-05:00", "endDate": "2026-12-05T20:00:00-05:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "isAccessibleForFree": true, "location": {"@type": "Place", "name": "The Cove at St. Johns", "address": {"@type": "PostalAddress", "addressLocality": "Fruit Cove", "addressRegion": "FL", "addressCountry": "US"}}, "image": "https://jennkassan.com/assets/flyer-twice-upon-a-christmas.webp", "description": "Holiday evening with 8 authors for adult readers, including Jenn Kassan signing Chasing Chaos, Finding Home. Artisan gifts, charcuterie and drinks. Free to attend.", "url": "https://www.facebook.com/share/1HhUjrZpvp/", "performer": {"@type": "Person", "name": "Jenn Kassan"}, "organizer": [{"@type": "Organization", "name": "5&Why"}, {"@type": "Organization", "name": "The Cove at St. Johns"}]}, {"@context": "https://schema.org", "@type": "Event", "name": "Daniella Strong Benefit", "startDate": "2026-11-08T10:00:00-05:00", "endDate": "2026-11-08T13:00:00-05:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "VFW Palm Coast", "address": {"@type": "PostalAddress", "addressLocality": "Palm Coast", "addressRegion": "FL", "addressCountry": "US"}}, "image": "https://jennkassan.com/assets/flyer-daniella-strong.webp", "description": "Community benefit with vendors and raffle, hosted by 5&Why. Jenn Kassan will be there with signed copies of Chasing Chaos, Finding Home.", "organizer": {"@type": "Organization", "name": "5&Why", "email": "info@5andwhy.com"}, "url": "https://www.facebook.com/share/1CNUYUZCeB/"}, {"@context": "https://schema.org", "@type": "Event", "name": "Jenn Kassan book signing at the Southern Chaos gig", "startDate": "2026-11-27T20:00:00-05:00", "endDate": "2026-11-27T23:00:00-05:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Mile Marker 803 Clubhouse", "address": {"@type": "PostalAddress", "streetAddress": "European Village", "addressLocality": "Palm Coast", "addressRegion": "FL", "addressCountry": "US"}}, "image": "https://jennkassan.com/assets/flyer-southern-chaos.webp", "description": "Live music from Southern Chaos and a book signing with Jenn Kassan, author of Chasing Chaos, Finding Home.", "performer": [{"@type": "MusicGroup", "name": "Southern Chaos"}, {"@type": "Person", "name": "Jenn Kassan", "url": "https://jennkassan.com/"}], "organizer": {"@type": "Person", "name": "Jenn Kassan", "url": "https://jennkassan.com/"}, "url": "https://www.facebook.com/share/1Cph82VrLA/"}, {"@context": "https://schema.org", "@type": "Event", "name": "Jenn Kassan book signing at Cue Note Billiards", "startDate": "2026-12-08T19:00:00-05:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Cue Note Billiards", "address": {"@type": "PostalAddress", "streetAddress": "160 Cypress Point Pkwy, Ste C114", "addressLocality": "Palm Coast", "addressRegion": "FL", "postalCode": "32164", "addressCountry": "US"}}, "image": "https://jennkassan.com/assets/flyer-cue-note.webp", "description": "Meet Jenn Kassan, author of Chasing Chaos, Finding Home, and get a signed copy.", "performer": {"@type": "Person", "name": "Jenn Kassan", "url": "https://jennkassan.com/"}, "organizer": {"@type": "Person", "name": "Jenn Kassan", "url": "https://jennkassan.com/"}, "url": "https://fb.me/e/4nV0NKYh2"}, {"@context": "https://schema.org", "@type": "Event", "name": "Jenn Kassan book signing at Cue Note Billiards", "startDate": "2026-12-09T19:00:00-05:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Cue Note Billiards", "address": {"@type": "PostalAddress", "streetAddress": "160 Cypress Point Pkwy, Ste C114", "addressLocality": "Palm Coast", "addressRegion": "FL", "postalCode": "32164", "addressCountry": "US"}}, "image": "https://jennkassan.com/assets/flyer-cue-note.webp", "description": "Meet Jenn Kassan, author of Chasing Chaos, Finding Home, and get a signed copy.", "performer": {"@type": "Person", "name": "Jenn Kassan", "url": "https://jennkassan.com/"}, "organizer": {"@type": "Person", "name": "Jenn Kassan", "url": "https://jennkassan.com/"}, "url": "https://fb.me/e/6HDH3GOeA"}, {"@context": "https://schema.org", "@type": "Event", "name": "Women's Wellness Expo of Palm Coast", "startDate": "2027-01-30", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Palm Coast Community Center", "address": {"@type": "PostalAddress", "streetAddress": "305 Palm Coast Pkwy NE", "addressLocality": "Palm Coast", "addressRegion": "FL", "postalCode": "32137", "addressCountry": "US"}}, "image": "https://jennkassan.com/assets/flyer-womens-wellness-expo.webp", "description": "Nonprofit women's physical, mental and spiritual wellness expo with local health and wellness vendors. Jenn Kassan will be there with signed copies of Chasing Chaos, Finding Home.", "performer": {"@type": "Person", "name": "Jenn Kassan", "url": "https://jennkassan.com/"}, "url": "https://www.facebook.com/share/1F48p46tbo/"}, {"@context": "https://schema.org", "@type": "Event", "name": "Jenn Kassan book signing at Barnes & Noble Daytona Beach", "startDate": "2027-06-05T13:00:00-04:00", "endDate": "2027-06-05T16:00:00-04:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Barnes & Noble", "address": {"@type": "PostalAddress", "streetAddress": "1115 Cornerstone Blvd, Ste C", "addressLocality": "Daytona Beach", "addressRegion": "FL", "postalCode": "32117", "addressCountry": "US"}}, "image": "https://jennkassan.com/assets/book-cover.webp", "description": "Meet Jenn Kassan, author of Chasing Chaos, Finding Home, and get a signed copy.", "performer": {"@type": "Person", "name": "Jenn Kassan", "url": "https://jennkassan.com/"}, "url": "https://jennkassan.com/#events"}, {"@context": "https://schema.org", "@type": "Event", "name": "Jenn Kassan at the Cue Note Billiards Christmas Cookie & Treat Exchange", "startDate": "2026-12-17T18:00:00-05:00", "endDate": "2026-12-17T22:00:00-05:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Cue Note Billiards", "address": {"@type": "PostalAddress", "streetAddress": "160 Cypress Point Pkwy, Ste C114", "addressLocality": "Palm Coast", "addressRegion": "FL", "postalCode": "32164", "addressCountry": "US"}}, "image": "https://jennkassan.com/assets/flyer-cue-note-cookie-exchange.webp", "performer": {"@type": "Person", "name": "Jenn Kassan", "url": "https://jennkassan.com/"}, "url": "https://jennkassan.com/#events"}, {"@context": "https://schema.org", "@type": "Event", "name": "Southern Chaos + Chasing Chaos at 1405 Saloon", "startDate": "2026-12-20T18:00:00-05:00", "endDate": "2026-12-20T21:00:00-05:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "1405 Saloon", "address": {"@type": "PostalAddress", "streetAddress": "1405 E. Moody Blvd", "addressLocality": "Bunnell", "addressRegion": "FL", "postalCode": "32110", "addressCountry": "US"}}, "image": "https://jennkassan.com/assets/flyer-1405-saloon.webp", "performer": [{"@type": "Person", "name": "Jenn Kassan", "url": "https://jennkassan.com/"}, {"@type": "MusicGroup", "name": "Southern Chaos"}], "url": "https://jennkassan.com/#events"}, {"@context": "https://schema.org", "@type": "Event", "name": "Southern Chaos + Jenn Kassan book signing at Mile Marker 803", "startDate": "2027-02-13", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Mile Marker 803 Clubhouse", "address": {"@type": "PostalAddress", "streetAddress": "European Village", "addressLocality": "Palm Coast", "addressRegion": "FL", "addressCountry": "US"}}, "image": "https://jennkassan.com/assets/book-cover.webp", "performer": [{"@type": "Person", "name": "Jenn Kassan", "url": "https://jennkassan.com/"}, {"@type": "MusicGroup", "name": "Southern Chaos"}], "url": "https://jennkassan.com/#events"}]</script>
   <script data-goatcounter="https://jennkassanfio.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body id="top">
 
+<a class="idt-ribbon" href="i-did-a-thing.html?utm_campaign=home-ribbon"><span class="r-new">New</span> <b>#IDidAThing</b> <span class="r-txt">What did you do this week? Share your win&nbsp;&rarr;</span></a>
 <header class="site-head">
   <div class="wrap head-in">
     <a class="brand" href="#top"><img src="assets/logo-sm.webp" alt="" width="42" height="43"><b>FIGURING IT OUT</b></a>
@@ -755,6 +773,25 @@ footer a:hover{color:var(--gold)}
 </header>
 
 <main>
+<!-- I DID A THING CAMPAIGN (top of home) -->
+<section class="idt-camp" id="i-did-a-thing" aria-labelledby="camp-h">
+  <img class="camp-leaf" src="assets/leaves.webp" alt="" aria-hidden="true">
+  <div class="wrap camp-in">
+    <div class="camp-txt">
+      <p class="camp-kicker"><span>New</span> Join the #IDidAThing campaign</p>
+      <p class="camp-big" aria-hidden="true">I did a thing.</p>
+      <h2 id="camp-h">What did you do this week?</h2>
+      <p class="camp-sub">Made the call. Sent the email. Got out of bed on a hard day. Published the album. Big or small, if it moved you forward, it counts. Share your win, cheer someone on, and pass it along.</p>
+      <div class="camp-nudge"><span class="lbl">This week's nudge</span><b id="camp-nudge">The thing you kept putting off</b></div>
+      <div class="camp-cta">
+        <a class="btn btn-gold camp-main" href="i-did-a-thing.html?utm_campaign=home-hero">Share your win</a>
+        <a class="btn btn-cream-line" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fjennkassan.com%2Fi-did-a-thing%3Futm_campaign%3Dshare" target="_blank" rel="noopener">Pass it on</a>
+        <a class="camp-link" href="https://www.facebook.com/share/g/17vJJT11QF/" target="_blank" rel="noopener">See what others did &rarr;</a>
+      </div>
+    </div>
+    <a class="camp-art" href="i-did-a-thing.html?utm_campaign=home-art" aria-label="Go to I Did a Thing"><img src="assets/idat-square.webp" alt="I did a thing. Every step counts. Share yours, #IDidAThing" width="720" height="720"></a>
+  </div>
+</section>
 <!-- PROFESSIONAL REVIEWS (featured) -->
 <section class="press" id="press" aria-labelledby="press-h">
   <div class="wrap">
@@ -788,17 +825,6 @@ footer a:hover{color:var(--gold)}
         <a class="btn btn-gold" href="#events">See the next signing</a>
         <a class="btn btn-cream-line" href="personal.html#southern-chaos">The Southern Chaos story</a>
       </div>
-    </div>
-  </div>
-</section>
-<!-- I DID A THING (featured) -->
-<section class="idt-band" aria-labelledby="idtb-h">
-  <div class="wrap idtb-in">
-    <p class="idtb-big" aria-hidden="true">I did a thing.</p>
-    <div>
-      <h2 id="idtb-h">What did you do this week?</h2>
-      <p>Made the call, finished the chapter, got out of bed on a hard day. Big or small, it counts. Share your win and cheer someone else on.</p>
-      <div class="idtb-cta"><a class="btn btn-gold" href="i-did-a-thing.html">Share your win</a><span class="idtb-tag">#IDidAThing</span></div>
     </div>
   </div>
 </section>
@@ -1333,6 +1359,9 @@ footer a:hover{color:var(--gold)}
 document.querySelectorAll('[data-end]').forEach(function(el){if(Date.parse(el.getAttribute('data-end'))<now)el.remove();});
 var sec=document.getElementById('events');if(sec&&!sec.querySelector('.ev'))sec.remove();
 var mt=document.querySelector('.meet');if(mt&&(!document.getElementById('events')||!mt.querySelector('.meet-dates li')))mt.remove();})();
+</script>
+<script>
+(function(){var N=[["The thing you kept putting off", "The call, the appointment, the email that sat in drafts. You finally did it."], ["A boundary you held", "You said no, or not now, and you meant it."], ["Something you finished", "Done counts more than perfect. Tell us what you wrapped up."], ["A time you asked for help", "Reaching out is a step forward, not a step back."], ["Something new you tried", "A class, a recipe, a route, a hobby. First tries count."], ["A hard day you got through", "Some days the win is getting to bedtime. That counts too."], ["Something you said out loud", "You spoke up, told your story, or finally said the thing."], ["A habit you kept, or started again", "The walk, the water, the journal. Starting over is still starting."], ["Someone you reconnected with", "The text you sent, the coffee you finally scheduled."], ["A fear you walked toward", "Shaky hands and all, you did it anyway."], ["Something you let go of", "A grudge, a clutter pile, an old story about yourself."], ["A kindness you gave yourself", "Rest, grace, a do-over. How did you take care of you?"]];var el=document.getElementById('camp-nudge');if(!el)return;var wk=Math.max(0,Math.floor((new Date()-new Date(2026,11,7))/6048e5));el.textContent=N[wk%N.length][0];})();
 </script>
 </body>
 </html>
